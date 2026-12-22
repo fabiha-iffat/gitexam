@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    cout << "Hello World!" << endl;
+    cout << "i will pass the exam"<< endl;
 
     return 0;
 }
